@@ -1,4 +1,4 @@
-# STATE.min — EntregaRota
+# STATE.min — Entrega Roda
 
 - **Status:** Salto UX 2026-08 (auth explícito + rota/check-in usável + brand v2)
 - **Domínio:** entregarota.tech42.com.br (DNS = CEO)

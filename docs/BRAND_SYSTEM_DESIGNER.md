@@ -1,8 +1,8 @@
-# Brand System — EntregaRota
+# Brand System — Entrega Roda
 
 | Campo | Valor |
 |:---|:---|
-| Produto | EntregaRota |
+| Produto | Entrega Roda |
 | Versão deste doc | **2.0** vigente |
 | Dono | CEO + diretor-design-ux + designer-visual |
 | Última atualização | 2026-08-24 |
@@ -12,7 +12,7 @@
 
 ## 1. Para que este arquivo existe
 
-Contrato visual e de experiência do **EntregaRota** — landing, rota do entregador (check-in), operador e área gerencial.
+Contrato visual e de experiência do **Entrega Roda** — landing, rota do entregador (check-in), operador e área gerencial.
 
 Implementação: `web/app/globals.css` (tokens `:root`) + App Router. Este doc manda; o CSS obedece.
 
@@ -28,7 +28,7 @@ Implementação: `web/app/globals.css` (tokens `:root`) + App Router. Este doc m
 
 ---
 
-## 3. Chassis Tech42 (comum) + pele EntregaRota (distinta)
+## 3. Chassis Tech42 (comum) + pele Entrega Roda (distinta)
 
 ### 3.1 Chassis — o que não muda entre produtos da casa
 
@@ -42,7 +42,7 @@ Implementação: `web/app/globals.css` (tokens `:root`) + App Router. Este doc m
 | Card | só quando há interação (parada acionável) |
 | Layouts | home gerencial, dashboard, settings, users (§8) |
 
-### 3.2 Pele — o que é só EntregaRota
+### 3.2 Pele — o que é só Entrega Roda
 
 | Dimensão | Decisão |
 |:---|:---|
@@ -60,7 +60,7 @@ Implementação: `web/app/globals.css` (tokens `:root`) + App Router. Este doc m
 
 **Base:** DNA Cerbasi — acolher, educar, um próximo passo, sem pressão.
 
-**Voz EntregaRota:**
+**Voz Entrega Roda:**
 
 - Tom: operacional de rua, claro, sem jargão
 - Trata o leitor de: **você**
@@ -105,13 +105,13 @@ Landing → **Minha rota de hoje** → check-in na próxima parada → próxima
 
 ---
 
-## 6. UI — pele EntregaRota
+## 6. UI — pele Entrega Roda
 
 ### 6.1 Logo
 
 | Uso | Arquivo | Fundo |
 |:---|:---|:---|
-| Marca tipográfica | **EntregaRota** em Syne | escuro floresta |
+| Marca tipográfica | **Entrega Roda** em Syne | escuro floresta |
 | Favicon | pendente | — |
 
 ### 6.2 Cor — regra 70 / 20 / 10
@@ -208,7 +208,7 @@ Progressão de rota ≤ 200ms; sem glow cítrico. `prefers-reduced-motion` off.
 
 ```css
 :root {
-  /* Pele EntregaRota */
+  /* Pele Entrega Roda */
   --color-bg: #0C1512;
   --color-surface: #14241C;
   --color-brand: #1F4A3A;
@@ -281,4 +281,4 @@ Vigente 2026-08-24 (v2.0). Mudança de cor/tipo: este doc + `:root` juntos.
 
 ---
 
-*Tech 42 LTDA — EntregaRota · Brand System 2.0 · 2026-08-24*
+*Tech 42 LTDA — Entrega Roda · Brand System 2.0 · 2026-08-24*

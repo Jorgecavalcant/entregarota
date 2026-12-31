@@ -1,4 +1,4 @@
-# EntregaRota
+# Entrega Roda
 
 Rotas do dia para distribuição local: check-in com geolocalização/ping no mapa e pendências.
 

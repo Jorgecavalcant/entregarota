@@ -30,7 +30,7 @@ function EntrarForm() {
     <div className="shell">
       <div className="brand-row">
         <span className="brand-mark">ER</span>
-        <span className="brand-name">EntregaRota</span>
+        <span className="brand-name">Entrega Roda</span>
       </div>
 
       <p className="eyebrow">Acesso do operador</p>

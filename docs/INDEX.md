@@ -1,4 +1,4 @@
-# Índice — EntregaRota
+# Índice — Entrega Roda
 
 - [PRD](PRD.md)
 - [SPEC](SPEC.md)

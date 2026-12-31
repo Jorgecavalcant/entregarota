@@ -8,3 +8,7 @@ __pycache__/
 .pytest_cache/
 .DS_Store
 *.tsbuildinfo
+
+# Bancos de teste
+api/.ceo-qa.db
+api/.ceo-qa.db-*

@@ -1,8 +1,8 @@
-# SPEC — EntregaRota · Salto UX 2026-08
+# SPEC — Entrega Roda · Salto UX 2026-08
 
 > Complementa o MVP. Só o delta necessário para o MUST do conselho (prio 4, se tempo). Sem código nesta entrega.
 
-**Produto:** EntregaRota · https://entregarota.tech42.com.br  
+**Produto:** Entrega Roda · https://entregarota.tech42.com.br  
 **Telas:** `/`, `/rota`, `/operador` (+ eventual `/entrar` ou gate de login)
 
 ---

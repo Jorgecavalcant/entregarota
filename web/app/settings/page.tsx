@@ -84,7 +84,7 @@ export default function SettingsPage() {
       <header className="page-header">
         <div className="brand-row">
           <span className="brand-mark">ER</span>
-          <span className="brand-name">EntregaRota</span>
+          <span className="brand-name">Entrega Roda</span>
         </div>
         <Link href="/" className="btn btn-ghost">
           ← Voltar
@@ -101,7 +101,7 @@ export default function SettingsPage() {
           ⚠️ Estas configurações ficam salvas <strong>somente neste aparelho</strong>{" "}
           (armazenamento local do navegador). Elas não são enviadas ao servidor
           e não aparecem em outro celular, computador ou usuário que acesse o
-          EntregaRota.
+          Entrega Roda.
         </div>
 
         {ok && <div className="alert alert--ok">{ok}</div>}
@@ -121,7 +121,7 @@ export default function SettingsPage() {
                 type="text"
                 value={form.nomeEmpresa}
                 onChange={(e) => update("nomeEmpresa", e.target.value)}
-                placeholder="Ex.: EntregaRota Logística LTDA"
+                placeholder="Ex.: Entrega Roda Logística LTDA"
                 required
               />
             </div>

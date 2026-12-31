@@ -1,4 +1,4 @@
-# STATE — EntregaRota
+# STATE — Entrega Roda
 
 **Atualizado:** 2026-08-24
 
