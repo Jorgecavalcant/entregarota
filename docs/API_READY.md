@@ -1,4 +1,4 @@
-# API_READY.md — EntregaRota
+# API_READY.md — Entrega Roda
 
 Referência de prontidão da API para o frontend web.
 

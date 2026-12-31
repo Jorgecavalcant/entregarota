@@ -1,6 +1,6 @@
-# PRD — EntregaRota
+# PRD — Entrega Roda
 
-> **Produto:** EntregaRota  
+> **Produto:** Entrega Roda  
 > **Domínio:** https://entregarota.tech42.com.br  
 > **Path:** `PROJETOS/entregarota`  
 > **Prioridade conselho:** 4  
@@ -24,7 +24,7 @@ O MVP já tem rota de hoje, check-in com GPS e contagens, mas:
 2. Painel de feitas/pendentes existe como números, mas o salto pede clareza operacional
 3. Mapa/lista ainda ruidosos para o entregador (SHOULD)
 
-**Se não resolver (e houver tempo no pacote prio 4):** EntregaRota fica atrás dos produtos prio 1–3 no conselho.
+**Se não resolver (e houver tempo no pacote prio 4):** Entrega Roda fica atrás dos produtos prio 1–3 no conselho.
 
 ---
 
@@ -100,7 +100,7 @@ O MVP já tem rota de hoje, check-in com GPS e contagens, mas:
 
 - **Urgência:** Média-alta (conselho prio 4 — “se tempo”)
 - **Depende de:** MVP no ar (`entregarota.tech42.com.br`)
-- **Bloqueia:** demo salto UX EntregaRota
+- **Bloqueia:** demo salto UX Entrega Roda
 
 ---
 

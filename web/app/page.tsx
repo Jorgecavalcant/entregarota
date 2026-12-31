@@ -5,7 +5,7 @@ export default function HomePage() {
     <main className="shell">
       <div className="brand-row">
         <span className="brand-mark">ER</span>
-        <span className="brand-name">EntregaRota</span>
+        <span className="brand-name">Entrega Roda</span>
       </div>
 
       <section className="hero-route">
@@ -58,7 +58,7 @@ export default function HomePage() {
       </nav>
 
       <footer className="site-footer">
-        <span>EntregaRota · Tech42</span>
+        <span>Entrega Roda · Tech42</span>
         <span>v2.0</span>
       </footer>
     </main>

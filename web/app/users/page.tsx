@@ -95,7 +95,7 @@ export default function UsersPage() {
       <header className="page-header">
         <div className="brand-row">
           <span className="brand-mark">ER</span>
-          <span className="brand-name">EntregaRota</span>
+          <span className="brand-name">Entrega Roda</span>
           <div style={{ marginLeft: "auto" }}>
             {ready && (
               <>

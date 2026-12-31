@@ -18,7 +18,7 @@ const ibm = IBM_Plex_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "EntregaRota",
+  title: "Entrega Roda",
   description: "Sua rota de hoje — check-in parada a parada. Tech42.",
 };
 

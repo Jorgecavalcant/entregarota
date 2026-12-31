@@ -1,4 +1,4 @@
-# TESTE.md — EntregaRota
+# TESTE.md — Entrega Roda
 
 Guia de teste manual ponta a ponta.
 
